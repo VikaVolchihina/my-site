@@ -1,0 +1,62 @@
+body { 
+    background-color: #F1ACBC; 
+    margin: 0px; 
+    font-family: Arial, sans-serif; 
+    font-size: 1.2rem;
+}
+h1 { 
+    text-align: center; 
+    color: white; 
+} 
+h2 { 
+    color: #A01D33; 
+    margin: 20px; 
+}
+header { 
+    background-color: #A01D33; 
+    margin: 0px; 
+    padding: 20px; 
+}
+.content { 
+    margin: 20px; 
+    display: flex; 
+    align-items: flex-start; 
+    gap: 20px; 
+}
+.photo { 
+    border: 5px solid #A01D33; 
+    border-radius: 10px; 
+    width: 250px; 
+    height: auto; 
+}
+p { 
+    margin: 20px; 
+} 
+table { 
+    margin: 20px; 
+    border-collapse: collapse; 
+    background-color: #F1ACBC; 
+}
+th, td { 
+    border: 2px solid #A01D33; 
+    padding: 10px; 
+}
+ul, ol { 
+    margin: 20px; 
+}
+
+/* Стили для навигационного меню */
+nav {
+    background-color: #A01D33;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
